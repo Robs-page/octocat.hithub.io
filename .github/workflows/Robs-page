@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Persoonlijke Website - Welkom</title>
+
+<style>
+:root{
+    --primary:#1f3c88;
+    --secondary:#4a69bd;
+    --accent:#f6b93b;
+    --light:#f5f6fa;
+    --dark:#2f3640;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:var(--light);
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:var(--dark);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    background:white;
+    margin:25px 0;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+section:hover{
+    transform:translateY(-4px);
+}
+
+h2{
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    box-shadow:0 4px 20px rgba(0,0,0,.2);
+    margin-bottom:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:10px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+.video-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:20px;
+}
+
+iframe{
+    width:100%;
+    height:220px;
+    border:none;
+    border-radius:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact-form button{
+    background:var(--primary);
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:var(--secondary);
+}
+
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+.quote{
+    background:#eef4ff;
+    border-left:5px solid var(--accent);
+    padding:15px;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welkom op mijn persoonlijke website</h1>
+    <p>Technologie • Muziek • Hobby's • Levenswijsheid</p>
+</header>
+
+<nav>
+    <a href="#over">Over mij</a>
+    <a href="#hobby">Hobby's</a>
+    <a href="#muziek">Muziek</a>
+    <a href="#technologie">Technologie & AI</a>
+    <a href="#fotoalbum">Fotoalbum</a>
+    <a href="#videos">Video's</a>
+    <a href="#tips">Tips</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="over" class="hero">
+    <img src="https://picsum.photos/300?grayscale" alt="Profielfoto">
+
+    <h2>Over mij</h2>
+
+    <p>
+        Hallo en welkom. Ik ben een enthousiaste liefhebber van technologie,
+        kunstmatige intelligentie, ruimtevaart en muziek.
+        Vanuit Vlaanderen volg ik dagelijks nieuwe ontwikkelingen in de digitale wereld.
+    </p>
+
+    <div class="quote">
+        "Je bent nooit te oud om iets nieuws te leren."
+    </div>
+</section>
+
+<section id="hobby">
+    <h2>Mijn hobby's</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🚶 Wandelen</h3>
+            <p>Genieten van de natuur en gezond blijven.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Technologie</h3>
+            <p>Nieuwe innovaties en digitale ontwikkelingen volgen.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Lezen</h3>
+            <p>Steeds nieuwe kennis opdoen.</p>
+        </div>
+
+        <div class="card">
+            <h3>📷 Fotografie</h3>
+            <p>Mooie momenten vastleggen.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="muziek">
+    <h2>Mijn favoriete muziek</h2>
+
+    <ul>
+        <li>Dire Straits</li>
+        <li>Queen</li>
+        <li>The Beatles</li>
+        <li>Pink Floyd</li>
+        <li>ABBA</li>
+        <li>Eric Clapton</li>
+    </ul>
+
+    <p style="margin-top:15px;">
+        Muziek is voor mij ontspanning, herinnering en inspiratie.
+    </p>
+</section>
+
+<section id="technologie">
+    <h2>Technologie & AI</h2>
+
+    <p>
+        Ik volg met bijzondere interesse de ontwikkelingen rond AI,
+        satellietcommunicatie en ruimtevaart.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🤖 Kunstmatige Intelligentie</h3>
+            <p>ChatGPT, machine learning en de toekomst van AI.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛰️ Starlink</h3>
+            <p>Wereldwijde internetverbinding via satellieten.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Ruimtevaart</h3>
+            <p>Nieuwe missies, raketten en ontdekkingen.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="fotoalbum">
+    <h2>Fotoalbum</h2>
+
+    <div class="gallery">
+        <img src="https://picsum.photos/600/400?1" alt="">
+        <img src="https://picsum.photos/600/400?2" alt="">
+        <img src="https://picsum.photos/600/400?3" alt="">
+        <img src="https://picsum.photos/600/400?4" alt="">
+        <img src="https://picsum.photos/600/400?5" alt="">
+        <img src="https://picsum.photos/600/400?6" alt="">
+    </div>
+</section>
+
+<section id="videos">
+    <h2>Interessante video's</h2>
+
+    <div class="video-grid">
+
+        <iframe
+        src="https://www.youtube.com/embed/aircAruvnKk"
+        allowfullscreen></iframe>
+
+        <iframe
+        src="https://www.youtube.com/embed/bMknfKXIFA8"
+        allowfullscreen></iframe>
+
+    </div>
+</section>
+
+<section id="tips">
+    <h2>Mijn persoonlijke tips</h2>
+
+    <ul>
+        <li>Blijf altijd nieuwsgierig.</li>
+        <li>Maak dagelijks tijd voor beweging.</li>
+        <li>Gebruik technologie als hulpmiddel, niet als doel.</li>
+        <li>Investeer in gezondheid en levenskwaliteit.</li>
+        <li>Blijf leren, ongeacht je leeftijd.</li>
+        <li>Geniet van muziek en mooie momenten.</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form class="contact-form">
+
+        <label>Naam</label>
+        <input type="text" placeholder="Uw naam">
+
+        <label>E-mail</label>
+        <input type="email" placeholder="Uw e-mailadres">
+
+        <label>Bericht</label>
+        <textarea rows="6" placeholder="Typ hier uw bericht"></textarea>
+
+        <button type="submit">Verstuur bericht</button>
+
+    </form>
+</section>
+
+</div>
+
+<footer>
+    <p>
+        © 2026 Persoonlijke Website |
+        Ontworpen met passie voor technologie, muziek en levenslang leren.
+    </p>
+</footer>
+
+</body>
+</html>
+        
